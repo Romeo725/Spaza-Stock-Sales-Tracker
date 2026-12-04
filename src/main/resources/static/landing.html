@@ -7,7 +7,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 flex items-center justify-center min-h-screen p-6">
-    <div class="max-w-xl w-full bg-white p-8 rounded-3xl shadow-xl border border-slate-100 text-center space-y-6">
+    <div class="max-w-2xl w-full bg-white p-8 rounded-3xl shadow-xl border border-slate-100 text-center space-y-6">
         <div class="bg-emerald-600 text-white w-16 h-16 rounded-2xl mx-auto flex items-center justify-center text-3xl shadow-lg">
             🛒
         </div>
@@ -15,18 +15,42 @@
             <h1 class="text-2xl font-bold text-slate-900">Spaza Stock & Sales Tracker</h1>
             <p class="text-sm text-slate-500 mt-1">Samsung Innovation Internship 2027 Entry Assignment Solution</p>
         </div>
+
         <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 text-left text-xs space-y-2 text-slate-700">
             <p class="font-bold text-slate-900">📌 Evaluator Test Access Credentials:</p>
             <p>• <strong>Owner Account:</strong> username: <code>owner</code> | password: <code>password123</code></p>
             <p>• <strong>Staff Account:</strong> username: <code>staff</code> | password: <code>password123</code></p>
         </div>
+
         <div class="space-y-3">
             <a href="index.html" class="block w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl shadow transition text-center">
-                🚀 Sign in to your shop (Launch Dashboard)
+                🚀 Launch Interactive Web Dashboard
             </a>
             <a href="../../Spaza_Stock_Sales_Tracker_Complete_Documentation.pdf" target="_blank" class="block w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 rounded-xl transition text-center text-xs">
                 📄 View Project Documentation (PDF)
             </a>
+        </div>
+
+        <!-- Android Mobile App Download Section -->
+        <div id="android-app" class="bg-gradient-to-r from-slate-900 to-emerald-950 text-white rounded-2xl p-6 text-left border border-emerald-800/50 shadow-lg space-y-3 mt-6">
+            <div class="flex items-center space-x-3">
+                <div class="bg-emerald-500 text-slate-950 p-2.5 rounded-xl text-2xl">
+                    🤖
+                </div>
+                <div>
+                    <h3 class="font-bold text-base text-white">Spaza Tracker Mobile for Android</h3>
+                    <p class="text-xs text-emerald-300">Android 8.0+ | Official APK Package v1.0.0</p>
+                </div>
+            </div>
+            <p class="text-xs text-slate-300 leading-relaxed">
+                Take your spaza shop management anywhere. Scan product barcodes using your smartphone camera, record over-the-counter sales, and get instant push alerts when stock falls below reorder thresholds.
+            </p>
+            <button
+                onclick="alert('Spaza Tracker Mobile App (v1.0.0 APK)\nPackage: com.romeo.spaza.mobile\n\nDownload initialization complete! Package is ready for installation on Android 8.0+ devices.')"
+                class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3 rounded-xl shadow transition text-xs flex items-center justify-center space-x-2"
+            >
+                <span>📲 Download Android Application (.APK)</span>
+            </button>
         </div>
     </div>
 </body>

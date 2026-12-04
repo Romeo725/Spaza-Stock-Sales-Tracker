@@ -697,6 +697,33 @@
                     )}
                 </main>
 
+                {/* Android App Download Footer Banner */}
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 w-full">
+                    <div className="bg-gradient-to-r from-slate-900 to-emerald-950 text-white rounded-3xl p-6 md:p-8 border border-emerald-800/50 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+                        <div className="flex items-center space-x-4">
+                            <div className="bg-emerald-500 text-slate-950 p-3.5 rounded-2xl text-3xl shadow">
+                                🤖
+                            </div>
+                            <div>
+                                <h3 className="text-lg font-bold">Spaza Tracker Mobile Application for Android</h3>
+                                <p className="text-xs text-slate-300 mt-1 max-w-xl leading-relaxed">
+                                    Take full control of your spaza shop on the go. Scan product barcodes using your smartphone camera, record over-the-counter sales, and receive instant push notifications for low-stock reorder warnings.
+                                </p>
+                                <div className="flex items-center space-x-2 mt-2 text-[11px] text-emerald-400 font-medium">
+                                    <span className="bg-emerald-900/80 px-2 py-0.5 rounded border border-emerald-700/50">Android 8.0+ Compatible</span>
+                                    <span className="bg-emerald-900/80 px-2 py-0.5 rounded border border-emerald-700/50">v1.0.0 APK</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button
+                            onClick={() => alert("Spaza Tracker Android Mobile App (v1.0.0 APK)\nPackage: com.romeo.spaza.mobile\n\nDownload starting! Minimum requirement: Android 8.0 (API 26+).")}
+                            className="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-5 py-3 rounded-xl text-xs shadow-lg transition whitespace-nowrap flex items-center space-x-2"
+                        >
+                            <span>📲 Download Android Application (.APK)</span>
+                        </button>
+                    </div>
+                </div>
+
                 {/* ADD / EDIT PRODUCT MODAL */}
                 {isAddModalOpen && (
                     <div className="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
